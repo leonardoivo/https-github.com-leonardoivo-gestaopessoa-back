@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.9" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="9.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="ApiDeTeste2.Aplication.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Aplication\ApiDeTeste2.Aplication.csproj" />
+    <ProjectReference Include="..\Domain\ApiDeTeste2.Domain.csproj" />
+    <ProjectReference Include="..\IOT\ApiDeTeste2.IOT.csproj" />
+  </ItemGroup>
+
+</Project>
